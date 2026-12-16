@@ -1,7 +1,296 @@
 {
   "schema_version": 1,
-  "initialized": false,
-  "initialized_channels": [],
-  "posted_video_ids": [],
-  "videos": {}
+  "initialized": true,
+  "initialized_channels": [
+    "UCt4t-jeY85JegMlZ-E5UWtA"
+  ],
+  "posted_video_ids": [
+    "yHm-uW-3t2A",
+    "zOaASkEaPJY",
+    "LLHvrGxJvU8",
+    "TQ3MPIxusJk",
+    "_xVcPpjKvt8",
+    "z8nEh5HnCqA",
+    "mKC03vYTojo",
+    "6LEeivtQ8Yg",
+    "aP0T3YHSQ9U",
+    "eBNwmnXtZx4",
+    "LTrWaEM1DI8",
+    "ZptlHmKmBSw",
+    "lGRx-xDllsY",
+    "t0znFCg6QVg",
+    "MKedLBzlJwI",
+    "9b_x7FXLSek",
+    "wqjXP9nQsps",
+    "-NY1wMacSp8",
+    "MpVm0kK5zSY",
+    "nnE6-dSBpoc",
+    "-SlJXV51Hi8",
+    "w11PrvxWxKw",
+    "GL3oMl5iDas",
+    "3uI4G3lrIBs",
+    "IPtErWVTeWc"
+  ],
+  "videos": {
+    "yHm-uW-3t2A": {
+      "video_id": "yHm-uW-3t2A",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Live: India-US Trade Deal | डील बड़ी, सियासत अड़ी | PM Modi | Rahul Gandhi | Donald Trump",
+      "url": "https://www.youtube.com/watch?v=yHm-uW-3t2A",
+      "published_at": "2026-12-16T12:16:36+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "zOaASkEaPJY": {
+      "video_id": "zOaASkEaPJY",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "AAJTAK 2 LIVE । DELHI में RAHUL GANDHI की PRESS CONFERENCE, रायपुर में हुए हंगामे पर क्या कहा?",
+      "url": "https://www.youtube.com/watch?v=zOaASkEaPJY",
+      "published_at": "2026-12-16T13:38:42+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "LLHvrGxJvU8": {
+      "video_id": "LLHvrGxJvU8",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Khabardar with Sweta Singh LIVE : आदिवासी आंदोलन के पीछे कौन है? | Chhattisgarh Adivasi Protest",
+      "url": "https://www.youtube.com/watch?v=LLHvrGxJvU8",
+      "published_at": "2026-12-16T14:20:36+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "TQ3MPIxusJk": {
+      "video_id": "TQ3MPIxusJk",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Asansol Coal Mine Accident News LIVE : आसनसोल कोयला खादान  हादसे का खुल गया राज !",
+      "url": "https://www.youtube.com/watch?v=TQ3MPIxusJk",
+      "published_at": "2026-12-16T14:39:38+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "_xVcPpjKvt8": {
+      "video_id": "_xVcPpjKvt8",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Sahil Joshi: आदिवासियों के आंदोलन पर बीजेपी की प्रेस कॉन्फ्रेंस#bjp #chhattisgarh #adivasiprotest",
+      "url": "https://www.youtube.com/shorts/_xVcPpjKvt8",
+      "published_at": "2026-12-16T14:50:09+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "z8nEh5HnCqA": {
+      "video_id": "z8nEh5HnCqA",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "AAJTAK 2 | MAHARASHTRA POLITICS | BJP और SHINDE सेना के बीच टकराव, हमले के बाद बढ़ा विवाद! | AT2",
+      "url": "https://www.youtube.com/watch?v=z8nEh5HnCqA",
+      "published_at": "2026-12-16T14:54:18+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "mKC03vYTojo": {
+      "video_id": "mKC03vYTojo",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Viral Video: एक गलती और हो गया बड़ा हादसा #viral #viralshorts #youtubeshorts #shorts #ytshorts",
+      "url": "https://www.youtube.com/shorts/mKC03vYTojo",
+      "published_at": "2026-12-16T14:54:28+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "6LEeivtQ8Yg": {
+      "video_id": "6LEeivtQ8Yg",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Eetha Success Party: 'ईथा' की सक्सेस पार्टी में पहुंचीं अक्षरा सिंह #eetha #shorts #bollywood",
+      "url": "https://www.youtube.com/shorts/6LEeivtQ8Yg",
+      "published_at": "2026-12-16T14:58:14+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "aP0T3YHSQ9U": {
+      "video_id": "aP0T3YHSQ9U",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Dangal With Sahil Joshi LIVE : 'अफवाह' पर आंदोलन सदन में 'आक्रमण'? | Chhattisgarh Assembly",
+      "url": "https://www.youtube.com/watch?v=aP0T3YHSQ9U",
+      "published_at": "2026-12-16T14:58:38+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "eBNwmnXtZx4": {
+      "video_id": "eBNwmnXtZx4",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Rahul Gandhi Press Conference News LIVE : प्रेस कॉन्फ्रेंस में राहुल गांधी का बड़ा खुलासा |",
+      "url": "https://www.youtube.com/watch?v=eBNwmnXtZx4",
+      "published_at": "2026-12-16T14:59:44+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "LTrWaEM1DI8": {
+      "video_id": "LTrWaEM1DI8",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Rahul Gandhi Press Conference LIVE: राहुल गांधी की प्रेस कॉन्फ्रेंस | Chhattisgarh | Trade Deal",
+      "url": "https://www.youtube.com/watch?v=LTrWaEM1DI8",
+      "published_at": "2026-12-16T15:03:12+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "ZptlHmKmBSw": {
+      "video_id": "ZptlHmKmBSw",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Viral Video: जवान की सूझबूझ से बची शख्स की जान #viral #viralshorts #youtubeshorts #shorts #ytshorts",
+      "url": "https://www.youtube.com/shorts/ZptlHmKmBSw",
+      "published_at": "2026-12-16T15:03:20+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "lGRx-xDllsY": {
+      "video_id": "lGRx-xDllsY",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "India- EU Trade Deal LIVE :  भारत- यूरोप के बीच बड़ा समझौता | PM Modi | European Union | Brussels",
+      "url": "https://www.youtube.com/watch?v=lGRx-xDllsY",
+      "published_at": "2026-12-16T15:04:32+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "t0znFCg6QVg": {
+      "video_id": "t0znFCg6QVg",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Jyotiraditya Scindia Exclusive: 'भारत 6 लाख करोड़ के मोबाइल का...' - सिंधिया #scindia #bjp #aajtak",
+      "url": "https://www.youtube.com/shorts/t0znFCg6QVg",
+      "published_at": "2026-12-16T15:08:09+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "MKedLBzlJwI": {
+      "video_id": "MKedLBzlJwI",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "UP Politics: क्यों Kajal Nishad ने CM Yogi का किया धन्यवाद? वजह जानकर आप भी हो जाएंगे हैरान",
+      "url": "https://www.youtube.com/watch?v=MKedLBzlJwI",
+      "published_at": "2026-12-16T15:11:45+00:00",
+      "recorded_at": "2026-12-16T15:29:33Z",
+      "status": "initialized"
+    },
+    "9b_x7FXLSek": {
+      "video_id": "9b_x7FXLSek",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Chhattisgarh Vidhan Sabha Ruckus: आरक्षण की मांग पर बवाल, Rahul Gandhi और Sambit Patra आमने-सामने!",
+      "url": "https://www.youtube.com/watch?v=9b_x7FXLSek",
+      "published_at": "2026-12-16T15:19:31+00:00",
+      "recorded_at": "2026-12-16T15:30:06Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "wqjXP9nQsps": {
+      "video_id": "wqjXP9nQsps",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Black & White With Anjana Om Kashyap LIVE: India-US Trade Deal |PM Modi | BJP |Congress |UP Election",
+      "url": "https://www.youtube.com/watch?v=wqjXP9nQsps",
+      "published_at": "2026-12-16T14:16:15+00:00",
+      "recorded_at": "2026-12-16T15:30:31Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "-NY1wMacSp8": {
+      "video_id": "-NY1wMacSp8",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Viral Video: तेज रफ्तार स्कॉर्पियो का खतरनाक वीडियो #shorts #aajtak #viral #news #ytshorts",
+      "url": "https://www.youtube.com/shorts/-NY1wMacSp8",
+      "published_at": "2026-12-16T15:14:07+00:00",
+      "recorded_at": "2026-12-16T15:30:32Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "MpVm0kK5zSY": {
+      "video_id": "MpVm0kK5zSY",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Eetha Success Party: 'ईथा' की सक्सेस पार्टी में पहुंचीं श्रद्धा कपूर #shraddhakapoor #bollywood",
+      "url": "https://www.youtube.com/shorts/MpVm0kK5zSY",
+      "published_at": "2026-12-16T15:15:14+00:00",
+      "recorded_at": "2026-12-16T15:30:34Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "nnE6-dSBpoc": {
+      "video_id": "nnE6-dSBpoc",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Madhya Pradesh: लकड़ी लेने गई महिलाओं को वन समिति ने दी सजा#MadhyaPradesh",
+      "url": "https://www.youtube.com/shorts/nnE6-dSBpoc",
+      "published_at": "2026-12-16T15:15:32+00:00",
+      "recorded_at": "2026-12-16T15:30:35Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "-SlJXV51Hi8": {
+      "video_id": "-SlJXV51Hi8",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Viral Video: बाइक सवार की जरा सी लापरवाही से हुआ बड़ा हादसा #viral #viralshorts #youtubeshorts",
+      "url": "https://www.youtube.com/shorts/-SlJXV51Hi8",
+      "published_at": "2026-12-16T15:15:39+00:00",
+      "recorded_at": "2026-12-16T15:30:37Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "w11PrvxWxKw": {
+      "video_id": "w11PrvxWxKw",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "IPL Auction में पहली बार खिलाड़ी पर लगी 28 करोड़ की बोली, टूटे सारे रिकॉर्ड!",
+      "url": "https://www.youtube.com/watch?v=w11PrvxWxKw",
+      "published_at": "2026-12-16T15:22:49+00:00",
+      "recorded_at": "2026-12-16T15:30:38Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "GL3oMl5iDas": {
+      "video_id": "GL3oMl5iDas",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Chhattisgarh Vidhan Sabha: तोड़फोड़ पर बड़ा एक्शन, Intelligence Chief और Collector-SP हटाए गए!",
+      "url": "https://www.youtube.com/watch?v=GL3oMl5iDas",
+      "published_at": "2026-12-16T15:22:51+00:00",
+      "recorded_at": "2026-12-16T15:30:40Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "3uI4G3lrIBs": {
+      "video_id": "3uI4G3lrIBs",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Shraddha Kapoor: छोटी बच्ची ने छुए श्रद्धा कपूर के पैर #shorts #shraddhakapoor #bollywood",
+      "url": "https://www.youtube.com/shorts/3uI4G3lrIBs",
+      "published_at": "2026-12-16T15:24:34+00:00",
+      "recorded_at": "2026-12-16T15:30:43Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "IPtErWVTeWc": {
+      "video_id": "IPtErWVTeWc",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Balaghat Viral Video: सूखी लकड़ी लेने गई महिलाओं से उठक-बैठक, वन विभाग पर उठे सवाल! | Khabardar",
+      "url": "https://www.youtube.com/watch?v=IPtErWVTeWc",
+      "published_at": "2026-12-16T15:24:48+00:00",
+      "recorded_at": "2026-12-16T15:30:44Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    }
+  }
 }
