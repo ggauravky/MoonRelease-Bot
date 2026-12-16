@@ -2,10 +2,10 @@ name: MoonRelease YouTube to Telegram Bot
 
 on:
   schedule:
-    # Runs every 10 minutes (UTC). Note: GitHub Actions scheduled jobs may face
-    # occasional delays under heavy platform load, and schedules on inactive
-    # public repositories are automatically disabled after 60 days without commits.
-    - cron: "*/10 * * * *"
+    # Runs once daily at 9:00 AM IST (03:30 UTC). Note: GitHub Actions scheduled
+    # jobs may experience minor delays under load, and schedules on inactive public
+    # repositories are automatically disabled after 60 days without commits.
+    - cron: "30 3 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -84,6 +84,14 @@ jobs:
             exit 0
           fi
 
-          git commit -m "chore(state): update MoonRelease posted videos [skip ci]"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TRIGGER_SOURCE="manual:${{ inputs.mode || 'run' }}"
+          else
+            TRIGGER_SOURCE="daily-schedule"
+          fi
+
+          git commit \
+            -m "chore(bot): record YouTube release check (${TRIGGER_SOURCE}) [skip ci]" \
+            -m "Automated state sync for data/posted_videos.json and data/release_history.md."
           git pull --rebase origin "${{ github.ref_name }}"
           git push origin "HEAD:${{ github.ref_name }}"
