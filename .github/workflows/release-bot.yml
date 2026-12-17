@@ -2,10 +2,10 @@ name: MoonRelease YouTube to Telegram Bot
 
 on:
   schedule:
-    # Runs once daily at 9:00 AM IST (03:30 UTC). Note: GitHub Actions scheduled
-    # jobs may experience minor delays under load, and schedules on inactive public
-    # repositories are automatically disabled after 60 days without commits.
-    - cron: "30 3 * * *"
+    # Runs once daily at 03:37 UTC (9:07 AM IST) to avoid :00/:30 GitHub Actions
+    # cron congestion. Scheduled jobs may still see minor delays, and schedules
+    # on inactive public repositories are disabled after 60 days without commits.
+    - cron: "37 3 * * *"
   workflow_dispatch:
     inputs:
       mode:

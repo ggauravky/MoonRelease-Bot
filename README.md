@@ -3,6 +3,7 @@
 Automated YouTube-to-Telegram release notifier powered by Python, YouTube RSS feeds, and a daily GitHub Actions workflow — completely free to operate.
 
 [![Release Bot](https://github.com/ggauravky/MoonRelease-Bot/actions/workflows/release-bot.yml/badge.svg)](https://github.com/ggauravky/MoonRelease-Bot/actions/workflows/release-bot.yml)
+[![CI Tests](https://github.com/ggauravky/MoonRelease-Bot/actions/workflows/ci.yml/badge.svg)](https://github.com/ggauravky/MoonRelease-Bot/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 [![Telegram Channel](https://img.shields.io/badge/Telegram-MoonReleaseUpdates-26A5E4?logo=telegram&logoColor=white)](https://t.me/MoonReleaseUpdates)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -35,7 +36,7 @@ Keeping community channels updated whenever new YouTube videos go live is tediou
 | Runtime | Python 3.12 | CLI orchestration, validation, retries, and logging |
 | Feed Parser | YouTube Atom RSS + `defusedxml` | Unauthenticated feed retrieval and safe XML parsing |
 | Messaging | Telegram Bot API + `requests` | Thumbnail/text alerts and inline URL buttons |
-| Scheduler | GitHub Actions (`cron` + `workflow_dispatch`) | Daily scheduled execution at 9:00 AM IST and manual triggers |
+| Scheduler | GitHub Actions (`cron` + `workflow_dispatch`) | Daily scheduled execution at 9:07 AM IST and manual triggers |
 | State & History | JSON + Markdown (`data/`) | Persistent processed IDs and human-readable release log |
 | Tests | `pytest` + `unittest.mock` | Offline unit and CLI workflow verification |
 
@@ -45,7 +46,7 @@ Keeping community channels updated whenever new YouTube videos go live is tediou
 
 ```mermaid
 flowchart LR
-    YT["YouTube RSS Feed<br/>(feeds/videos.xml)"] -->|"Fetch & Parse XML"| GHA["GitHub Actions Runner<br/>(Daily 9:00 AM IST / Manual)"]
+    YT["YouTube RSS Feed<br/>(feeds/videos.xml)"] -->|"Fetch & Parse XML"| GHA["GitHub Actions Runner<br/>(Daily 9:07 AM IST / Manual)"]
     Secrets["GitHub Secrets<br/>(Token, Chat ID, Channel ID)"] --> GHA
     State["data/posted_videos.json"] <-->|"Load & Atomic Save"| GHA
     GHA -->|"Unseen Video(s)"| TG["Telegram Bot API<br/>(sendPhoto / sendMessage fallback)"]
@@ -57,7 +58,7 @@ flowchart LR
 
 ## Daily Schedule & Duplicate Prevention
 
-- **Schedule:** [.github/workflows/release-bot.yml](.github/workflows/release-bot.yml) runs automatically **once daily at 9:00 AM IST** (`30 3 * * *` UTC) and supports manual runs at any time via `workflow_dispatch`.
+- **Schedule:** [.github/workflows/release-bot.yml](.github/workflows/release-bot.yml) runs automatically **once daily at 9:07 AM IST** (`37 3 * * *` UTC, scheduled off the `:00`/`:30` boundary to reduce GitHub Actions queue delays) and supports manual runs at any time via `workflow_dispatch`.
 - **Duplicate Prevention:**
   1. [state.py](src/state.py) loads [data/posted_videos.json](data/posted_videos.json) and validates its schema before fetching feeds.
   2. Uninitialized channels record existing RSS entries silently (`status: "initialized"`) without sending Telegram messages.
@@ -116,13 +117,13 @@ cp .env.example .env
    - `TELEGRAM_CHAT_ID`
    - `YOUTUBE_CHANNEL_ID`
 2. Under **Settings → Actions → General → Workflow permissions**, enable **Read and write permissions**.
-3. Open **Actions → MoonRelease YouTube to Telegram Bot → Run workflow** to run `test`, `init`, `demo-latest`, or `run` manually before the daily **9:00 AM IST** (`30 3 * * *` UTC) run.
+3. Open **Actions → MoonRelease YouTube to Telegram Bot → Run workflow** to run `test`, `init`, `demo-latest`, or `run` manually before the daily **9:07 AM IST** (`37 3 * * *` UTC) run.
 
 ---
 
 ## Testing
 
-All external network calls (YouTube RSS and Telegram Bot API) are mocked so tests run offline without credentials:
+All external network calls (YouTube RSS and Telegram Bot API) are mocked so tests run offline without credentials — both locally and automatically in [.github/workflows/ci.yml](.github/workflows/ci.yml) on every code push or pull request:
 
 ```bash
 python -m pytest -v
@@ -140,9 +141,9 @@ python -m pytest -v
 - **Credential Hygiene:** `.env` and local secret files are excluded via [.gitignore](.gitignore), while production credentials are injected only from GitHub Secrets.
 
 ### Limitations
-- **Daily Polling Window & RSS Feed Depth:** Because MoonRelease checks for new uploads **once daily at 9:00 AM IST**, older uploads may be missed if a channel publishes more videos between daily runs than the YouTube RSS feed retains (typically the latest ~15 entries).
+- **Daily Polling Window & RSS Feed Depth:** Because MoonRelease checks for new uploads **once daily at 9:07 AM IST**, older uploads may be missed if a channel publishes more videos between daily runs than the YouTube RSS feed retains (typically the latest ~15 entries).
 - **At-Least-Once Delivery:** State is persisted after Telegram accepts a message; if the runner crashes or fails `git push` before saving `data/posted_videos.json`, a notification could repeat on the next run.
-- **GitHub Actions Schedule Caveats:** Scheduled runs (`30 3 * * *` UTC) may experience minor queue delays, and GitHub disables scheduled workflows on public repositories after 60 days of commit inactivity.
+- **GitHub Actions Schedule Caveats:** Scheduled runs (`37 3 * * *` UTC) may still experience occasional queue delays, and GitHub disables scheduled workflows on public repositories after 60 days of commit inactivity.
 - **YouTube Shorts:** Public channel RSS feeds include YouTube Shorts alongside standard long-form videos.
 
 ### Future Improvements
