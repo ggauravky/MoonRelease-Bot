@@ -6,7 +6,6 @@
 .env
 .env.*
 !.env.example
-!.env.template
 
 # Local secrets and authentication files
 secrets.json
@@ -74,18 +73,3 @@ tmp/
 Thumbs.db
 Desktop.ini
 
-# ==========================================
-# Public project files - keep tracked
-# ==========================================
-!src/
-!tests/
-!data/
-!data/posted_videos.json
-!data/release_history.md
-!.github/
-!.github/workflows/
-!.github/workflows/*.yml
-!requirements.txt
-!README.md
-!LICENSE
-!.gitignore

@@ -54,6 +54,24 @@ flowchart LR
     GHA -->|"Commit [skip ci] if changed"| Repo["GitHub Repository"]
 ```
 
+### Example Telegram Notification
+
+```text
+[ Video Thumbnail ]
+
+🎬 New Release Alert!
+
+🎥 Title: Building Serverless Automations with Python
+
+👤 Channel: The Moon Devs
+
+📅 Published: 2026-12-17 16:00 UTC
+
+[ Watch on YouTube ]
+```
+
+> See live delivered alerts in [@MoonReleaseUpdates](https://t.me/MoonReleaseUpdates) or browse recorded runs in [data/release_history.md](data/release_history.md).
+
 ---
 
 ## Daily Schedule & Duplicate Prevention
@@ -95,7 +113,7 @@ cp .env.example .env
 | `TELEGRAM_BOT_TOKEN` | Yes | Bot token from `@BotFather` |
 | `TELEGRAM_CHAT_ID` | Yes | Public `@channel_username` or private `-100...` channel ID (bot must be an admin with **Post Messages**) |
 | `YOUTUBE_CHANNEL_ID` | Yes | Canonical YouTube channel ID (`UC...`), comma-separated for multiple channels |
-| `BRAND_NAME`, `NOTIFICATION_HEADER`, `WATCH_BUTTON_TEXT`, `INCLUDE_THUMBNAIL`, `MESSAGE_TEMPLATE`, `LOG_LEVEL` | No | Optional notification branding and formatting settings |
+| `BRAND_NAME`, `NOTIFICATION_HEADER`, `WATCH_BUTTON_TEXT`, `INCLUDE_THUMBNAIL`, `MESSAGE_TEMPLATE`, `REQUEST_TIMEOUT_SECONDS`, `LOG_LEVEL` | No | Optional branding, template formatting, HTTP timeout (`15`s), and logging settings |
 
 ### 3. CLI Commands
 
