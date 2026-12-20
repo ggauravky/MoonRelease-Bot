@@ -69,7 +69,18 @@
     "ceYKk9W933I",
     "3IdE6d5N8SQ",
     "dCt9hf4QxWk",
-    "c6S-5nxZQYk"
+    "c6S-5nxZQYk",
+    "4AkWchFR3sQ",
+    "LCZ2CQp52vk",
+    "eyYYAszHhQw",
+    "0NtlD-BdSbg",
+    "U4f_sHoyJXk",
+    "2d2BhkipKSQ",
+    "kLQEukvD7oA",
+    "l3WncgRudnM",
+    "E9yMu7uNlcQ",
+    "JshVxFffej4",
+    "QUuDV4tAFJU"
   ],
   "videos": {
     "yHm-uW-3t2A": {
@@ -769,6 +780,127 @@
       "url": "https://www.youtube.com/shorts/c6S-5nxZQYk",
       "published_at": "2026-12-19T09:04:59+00:00",
       "recorded_at": "2026-12-19T09:37:06Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "4AkWchFR3sQ": {
+      "video_id": "4AkWchFR3sQ",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Sonia Gandhi Electoral Roll Case: सोनिया गांधी पर दर्ज होगी FIR, BJP का आया बड़ा बयान | Top News",
+      "url": "https://www.youtube.com/watch?v=4AkWchFR3sQ",
+      "published_at": "2026-12-19T09:27:09+00:00",
+      "recorded_at": "2026-12-20T09:42:31Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "LCZ2CQp52vk": {
+      "video_id": "LCZ2CQp52vk",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Entertainment Viral Short Video: साथ नजर आए अहान शेट्टी और मेधा राणा #celebrities #bollywoodnews #at",
+      "url": "https://www.youtube.com/shorts/LCZ2CQp52vk",
+      "published_at": "2026-12-19T09:27:10+00:00",
+      "recorded_at": "2026-12-20T09:42:32Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "eyYYAszHhQw": {
+      "video_id": "eyYYAszHhQw",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "UP Politics LIVE Updates: Sanjay Nishad के बाद OP Rajbhar ने दिखाए सरकार को तेवर | UP Elections",
+      "url": "https://www.youtube.com/watch?v=eyYYAszHhQw",
+      "published_at": "2026-12-19T09:27:46+00:00",
+      "recorded_at": "2026-12-20T09:42:33Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "0NtlD-BdSbg": {
+      "video_id": "0NtlD-BdSbg",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Sambhal Masjid विवाद में सर्वे आदेश को चुनौती देने वाली याचिका खारिज, SC के नए फैसले में क्या?",
+      "url": "https://www.youtube.com/watch?v=0NtlD-BdSbg",
+      "published_at": "2026-12-19T09:30:00+00:00",
+      "recorded_at": "2026-12-20T09:42:34Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "U4f_sHoyJXk": {
+      "video_id": "U4f_sHoyJXk",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Shorts| तेज रफ्तार कार से कुचलने की कोशिश #car #shorts #viralvideo #aajtak",
+      "url": "https://www.youtube.com/shorts/U4f_sHoyJXk",
+      "published_at": "2026-12-19T09:30:08+00:00",
+      "recorded_at": "2026-12-20T09:42:34Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "2d2BhkipKSQ": {
+      "video_id": "2d2BhkipKSQ",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Jalandhar: AAP के उम्मीदवारों के घर पर ED का छापा #Jalandhar #EDRaid #AAP #Punjab",
+      "url": "https://www.youtube.com/shorts/2d2BhkipKSQ",
+      "published_at": "2026-12-19T09:30:20+00:00",
+      "recorded_at": "2026-12-20T09:42:38Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "kLQEukvD7oA": {
+      "video_id": "kLQEukvD7oA",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Asansol Coal Mine Blast: 7वें दिन भी अपनों के इंतजार में परिजन, बोले- मुआवजा नहीं, अपने लोग चाहिए",
+      "url": "https://www.youtube.com/watch?v=kLQEukvD7oA",
+      "published_at": "2026-12-19T09:32:22+00:00",
+      "recorded_at": "2026-12-20T09:42:39Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "l3WncgRudnM": {
+      "video_id": "l3WncgRudnM",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Gorakhpur: UP की बेटियों संग CM योगी ने की सेल्फी #YogiAdityanath #ScootyYojana #UPNews",
+      "url": "https://www.youtube.com/shorts/l3WncgRudnM",
+      "published_at": "2026-12-19T09:36:53+00:00",
+      "recorded_at": "2026-12-20T09:42:40Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "E9yMu7uNlcQ": {
+      "video_id": "E9yMu7uNlcQ",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Chhapra में जमीन के नीचे मिली विदेशी शराब #Chhapra #Bihar #LiquorSeized #BiharLiquorBan",
+      "url": "https://www.youtube.com/shorts/E9yMu7uNlcQ",
+      "published_at": "2026-12-19T09:37:46+00:00",
+      "recorded_at": "2026-12-20T09:42:40Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "JshVxFffej4": {
+      "video_id": "JshVxFffej4",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Rahul Gandhi के जूतों वाले बयान पर भड़के Ramdas Athawale, बोले- बेबुनियाद बातें करते हैं | Aaj Tak",
+      "url": "https://www.youtube.com/watch?v=JshVxFffej4",
+      "published_at": "2026-12-19T09:40:33+00:00",
+      "recorded_at": "2026-12-20T09:42:41Z",
+      "status": "sent",
+      "delivery_mode": "photo"
+    },
+    "QUuDV4tAFJU": {
+      "video_id": "QUuDV4tAFJU",
+      "channel_id": "UCt4t-jeY85JegMlZ-E5UWtA",
+      "channel_name": "Aaj Tak",
+      "title": "Jammu and Kashmir Snowfall 2026: थनाला गांव ने ओढ़ी सफेद चादर #bhaderwah #thanalla #thanallasnowfall",
+      "url": "https://www.youtube.com/shorts/QUuDV4tAFJU",
+      "published_at": "2026-12-19T09:41:16+00:00",
+      "recorded_at": "2026-12-20T09:42:45Z",
       "status": "sent",
       "delivery_mode": "photo"
     }
